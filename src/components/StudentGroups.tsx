@@ -20,12 +20,23 @@ const StudentGroups: React.FC = () => {
     return acc;
   }, {});
 
+  // Emoji mapping by grade
+  const gradeEmojis: Record<string, string> = {
+    A: "🏅",
+    B: "🎯",
+    C: "📘",
+    D: "⚠️",
+    F: "💀",
+  };
+
   return (
     <div>
       {Object.entries(grouped).map(([grade, group]) => (
         <div key={grade}>
-          <h4>Grade {grade}</h4>
-          <ul>
+          <h4>
+            Grade {grade} {gradeEmojis[grade] || ""}
+          </h4>
+          <ul className={`grade-${grade}`}>
             {group.map((student) => (
               <li key={student.id}>{student.name}</li>
             ))}

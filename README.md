@@ -1,73 +1,54 @@
-# React + TypeScript + Vite
+# 🧠 Working with React — Mapping Techniques Assignment
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📘 Project Overview
+This project demonstrates practical applications of **React’s mapping techniques**.  
+It consists of multiple functional components that show how to render, filter, and transform data dynamically using arrays and conditional logic.  
+Each component focuses on a unique use case for list rendering, conditional styling, and grouping data in React.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ⚙️ How the Project Works
+The application is organized into seven functional components inside the `src/components` folder.  
+Each component showcases a specific technique for handling arrays in React.
 
-## React Compiler
+1. **ShoppingList.tsx** – Displays a shopping list where “Eggs” appears crossed out to indicate it’s already bought.  
+2. **ProductList.tsx** – Lists products and highlights any item costing more than $500 in red text.  
+3. **MenuCategories.tsx** – Renders nested categories, with each category name displayed as a heading and its items listed below.  
+4. **BookList.tsx** – Displays a numbered list of books using an ordered list.  
+5. **AnimalFilter.tsx** – Filters a list of animals to show only those whose names begin with the letter “E”.  
+6. **StudentGroups.tsx** – Groups students by their grades using the `reduce()` method, then renders each group as a section with names listed underneath.  
+7. **MessageList.tsx** – Checks whether the message list is empty. If it is, it displays “No new messages”; otherwise, it shows all messages.
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+---
 
-## Expanding the ESLint configuration
+## 🧩 Integration in App.tsx
+All the above components are imported and displayed in the `App.tsx` file.  
+Each component is arranged in a clean layout with clear section headings, allowing easy navigation and understanding of how data transformation works in each example.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🎨 Styling
+The project uses basic CSS styling from `App.css` and `index.css` for readability and a neat presentation.  
+Error messages, conditional highlights, and spacing between components make the interface easy to follow.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🧾 What I Learned
+This assignment deepened my understanding of **how React handles lists and data transformations**.  
+I practiced using the `map()`, `filter()`, and `reduce()` methods to dynamically render UI elements and apply conditional rendering and styling logic.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 📂 Repository Structure
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+![Project Structure](src/assets/repo_structure.png)
+
+# 📂 React Exercises App
+
+![React Exercises](src/assets/react_exercises.png)
+---
+
+## Author
+- Dr. Lawan Hassan Adamu
+- Frontend Developer | Data Scientist | Educator
+- lawanhassan.ant@gmail.com or lawan.hassan@fud.edu.ng
