@@ -5,7 +5,7 @@ const AnimalFilter: React.FC = () => {
   const filtered = animals.filter((animal) => animal.startsWith("E"));
 
   return (
-    <ul>
+    <ul className="animal-list">
       {filtered.map((animal) => (
         <li key={animal}>{animal}</li>
       ))}

@@ -6,11 +6,11 @@ const MessageList: React.FC = () => {
   return (
     <div>
       {messages.length === 0 ? (
-        <p>No new messages</p>
+        <p className="no-messages">📭 No new messages</p>
       ) : (
         <ul>
           {messages.map((msg, index) => (
-            <li key={index}>{msg}</li>
+            <li key={index}>💬 {msg}</li>
           ))}
         </ul>
       )}

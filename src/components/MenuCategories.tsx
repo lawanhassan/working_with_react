@@ -16,7 +16,15 @@ const MenuCategories: React.FC = () => {
       {menu.map((section) => (
         <div key={section.category}>
           <h3>{section.category}</h3>
-          <ul>
+          <ul
+            className={`menu-list ${
+              section.category.toLowerCase() === "fruits"
+                ? "fruits-list"
+                : section.category.toLowerCase() === "vegetables"
+                ? "vegetables-list"
+                : ""
+            }`}
+          >
             {section.items.map((item) => (
               <li key={item}>{item}</li>
             ))}

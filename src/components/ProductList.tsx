@@ -14,11 +14,11 @@ const ProductList: React.FC = () => {
   ];
 
   return (
-    <ul>
+    <ul className="product-list">
       {products.map((product) => (
         <li
           key={product.id}
-          style={{ color: product.price > 500 ? "red" : "black" }}
+          className={product.price > 500 ? "expensive" : "affordable"}
         >
           {product.name} - ${product.price}
         </li>
